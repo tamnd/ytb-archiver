@@ -19,7 +19,7 @@ import (
 
 	"github.com/charmbracelet/fang"
 	"github.com/spf13/cobra"
-	"github.com/tamnd/kura/cache"
+	"github.com/tamnd/ytb-archiver/cache"
 	"github.com/tamnd/ytb-cli/youtube"
 )
 

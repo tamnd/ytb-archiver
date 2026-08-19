@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/tamnd/kura/archive"
+	"github.com/tamnd/ytb-archiver/archive"
 	"github.com/tamnd/ytb-cli/youtube"
 )
 

@@ -13,7 +13,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/tamnd/kura/repo"
+	"github.com/tamnd/ytb-archiver/repo"
 	"github.com/tamnd/ytb-cli/youtube"
 )
 

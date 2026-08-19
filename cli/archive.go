@@ -8,8 +8,8 @@ import (
 	"strings"
 
 	"github.com/spf13/cobra"
-	"github.com/tamnd/kura/archive"
-	"github.com/tamnd/kura/media"
+	"github.com/tamnd/ytb-archiver/archive"
+	"github.com/tamnd/ytb-archiver/media"
 )
 
 // newArchiveCmd builds either `kura archive` or, when add is true, `kura add`.

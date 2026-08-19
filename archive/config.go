@@ -11,7 +11,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/tamnd/kura/media"
+	"github.com/tamnd/ytb-archiver/media"
 )
 
 // Options is the resolved configuration for one capture, built from the CLI

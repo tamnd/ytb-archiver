@@ -10,7 +10,7 @@ import (
 	"os/signal"
 	"syscall"
 
-	"github.com/tamnd/kura/cli"
+	"github.com/tamnd/ytb-archiver/cli"
 )
 
 func main() {

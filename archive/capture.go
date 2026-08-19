@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/tamnd/kura/repo"
-	"github.com/tamnd/kura/tool"
+	"github.com/tamnd/ytb-archiver/repo"
+	"github.com/tamnd/ytb-archiver/tool"
 	"github.com/tamnd/ytb-cli/youtube"
 )
 

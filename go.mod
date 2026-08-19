@@ -1,4 +1,4 @@
-module github.com/tamnd/kura
+module github.com/tamnd/ytb-archiver
 
 go 1.26.4
 
