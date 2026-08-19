@@ -8,11 +8,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/tamnd/kura/media"
-	"github.com/tamnd/kura/render"
-	"github.com/tamnd/kura/render/html"
-	"github.com/tamnd/kura/render/md"
-	"github.com/tamnd/kura/repo"
+	"github.com/tamnd/ytb-archiver/media"
+	"github.com/tamnd/ytb-archiver/render"
+	"github.com/tamnd/ytb-archiver/render/html"
+	"github.com/tamnd/ytb-archiver/render/md"
+	"github.com/tamnd/ytb-archiver/repo"
 	"github.com/tamnd/ytb-cli/youtube"
 )
 

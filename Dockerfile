@@ -26,7 +26,7 @@ WORKDIR /out
 
 # Archives are written under /out by default:
 #
-#   docker run --rm -v "$PWD/out:/out" ghcr.io/tamnd/kura archive dQw4w9WgXcQ
+#   docker run --rm -v "$PWD/out:/out" ghcr.io/tamnd/ytb-archiver archive dQw4w9WgXcQ
 #
 # The kura user has no home directory of its own, so HOME points at the mounted
 # /out volume. That keeps kura's default output and resume state writable (it

@@ -6,7 +6,7 @@ import (
 	"net/http"
 
 	"github.com/spf13/cobra"
-	"github.com/tamnd/kura/repo"
+	"github.com/tamnd/ytb-archiver/repo"
 )
 
 // newServeCmd builds `kura serve <repo>`: a thin static file server over the

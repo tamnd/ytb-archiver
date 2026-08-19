@@ -25,9 +25,9 @@ builds:
       - -trimpath
     ldflags:
       - -s -w
-      - -X github.com/tamnd/kura/cli.Version={{ .Version }}
-      - -X github.com/tamnd/kura/cli.Commit={{ .ShortCommit }}
-      - -X github.com/tamnd/kura/cli.Date={{ .CommitDate }}
+      - -X github.com/tamnd/ytb-archiver/cli.Version={{ .Version }}
+      - -X github.com/tamnd/ytb-archiver/cli.Commit={{ .ShortCommit }}
+      - -X github.com/tamnd/ytb-archiver/cli.Date={{ .CommitDate }}
     mod_timestamp: "{{ .CommitTimestamp }}"
     targets:
       - linux_amd64
@@ -64,7 +64,7 @@ nfpms:
       - kura
     file_name_template: "{{ .ConventionalFileName }}"
     vendor: tamnd
-    homepage: https://github.com/tamnd/kura
+    homepage: https://github.com/tamnd/ytb-archiver
     maintainer: Duc-Tam Nguyen <tamnd87@gmail.com>
     description: Build offline, browsable archives of YouTube content.
     license: MIT
@@ -82,7 +82,7 @@ nfpms:
 
 dockers_v2:
   - images:
-      - ghcr.io/tamnd/kura
+      - ghcr.io/tamnd/ytb-archiver
     tags:
       - "{{ .Version }}"
       - latest
@@ -93,8 +93,8 @@ dockers_v2:
     labels:
       org.opencontainers.image.title: "{{ .ProjectName }}"
       org.opencontainers.image.description: "Build offline, browsable archives of YouTube content"
-      org.opencontainers.image.url: "https://github.com/tamnd/kura"
-      org.opencontainers.image.source: "https://github.com/tamnd/kura"
+      org.opencontainers.image.url: "https://github.com/tamnd/ytb-archiver"
+      org.opencontainers.image.source: "https://github.com/tamnd/ytb-archiver"
       org.opencontainers.image.version: "{{ .Version }}"
       org.opencontainers.image.revision: "{{ .FullCommit }}"
       org.opencontainers.image.licenses: "MIT"
@@ -108,7 +108,7 @@ homebrew_casks:
       name: homebrew-tap
       token: '{{ envOrDefault "HOMEBREW_TAP_GITHUB_TOKEN" "" }}'
     directory: Casks
-    homepage: https://github.com/tamnd/kura
+    homepage: https://github.com/tamnd/ytb-archiver
     description: Build offline, browsable archives of YouTube content
     skip_upload: '{{ if envOrDefault "HOMEBREW_TAP_GITHUB_TOKEN" "" }}false{{ else }}true{{ end }}'
     commit_author:
@@ -122,7 +122,7 @@ scoops:
       owner: tamnd
       name: scoop-bucket
       token: '{{ envOrDefault "SCOOP_BUCKET_GITHUB_TOKEN" "" }}'
-    homepage: https://github.com/tamnd/kura
+    homepage: https://github.com/tamnd/ytb-archiver
     description: Build offline, browsable archives of YouTube content
     license: MIT
     skip_upload: '{{ if envOrDefault "SCOOP_BUCKET_GITHUB_TOKEN" "" }}false{{ else }}true{{ end }}'

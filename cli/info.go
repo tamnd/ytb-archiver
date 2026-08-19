@@ -8,7 +8,7 @@ import (
 	"strings"
 
 	"github.com/spf13/cobra"
-	"github.com/tamnd/kura/repo"
+	"github.com/tamnd/ytb-archiver/repo"
 )
 
 // newInfoCmd builds `kura info <repo>`: a manifest summary — what the repo

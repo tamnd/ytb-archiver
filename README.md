@@ -1,10 +1,10 @@
 # kura
 
-[![ci](https://github.com/tamnd/kura/actions/workflows/ci.yml/badge.svg)](https://github.com/tamnd/kura/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/tamnd/kura)](https://github.com/tamnd/kura/releases/latest)
-[![Go Reference](https://pkg.go.dev/badge/github.com/tamnd/kura.svg)](https://pkg.go.dev/github.com/tamnd/kura)
-[![Go Report Card](https://goreportcard.com/badge/github.com/tamnd/kura)](https://goreportcard.com/report/github.com/tamnd/kura)
-[![License](https://img.shields.io/github/license/tamnd/kura)](./LICENSE)
+[![ci](https://github.com/tamnd/ytb-archiver/actions/workflows/ci.yml/badge.svg)](https://github.com/tamnd/ytb-archiver/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/tamnd/ytb-archiver)](https://github.com/tamnd/ytb-archiver/releases/latest)
+[![Go Reference](https://pkg.go.dev/badge/github.com/tamnd/ytb-archiver.svg)](https://pkg.go.dev/github.com/tamnd/ytb-archiver)
+[![Go Report Card](https://goreportcard.com/badge/github.com/tamnd/ytb-archiver)](https://goreportcard.com/report/github.com/tamnd/ytb-archiver)
+[![License](https://img.shields.io/github/license/tamnd/ytb-archiver)](./LICENSE)
 
 **kura** (蔵, "storehouse") builds offline, browsable archives of YouTube content.
 
@@ -52,12 +52,12 @@ philosophy for what it writes.
 ### Go
 
 ```bash
-go install github.com/tamnd/kura/cmd/kura@latest
+go install github.com/tamnd/ytb-archiver/cmd/kura@latest
 ```
 
 ### Release archives and Linux packages
 
-Every [release](https://github.com/tamnd/kura/releases) attaches `tar.gz`
+Every [release](https://github.com/tamnd/ytb-archiver/releases) attaches `tar.gz`
 archives (and a `.zip` for Windows) for Linux, macOS, Windows, and FreeBSD, plus
 `.deb`, `.rpm`, and `.apk` packages and a `checksums.txt`.
 Download the one for your platform, extract `kura`, and put it on your `PATH`.
@@ -79,7 +79,7 @@ The image carries kura and nothing else.
 Mount a directory for the output and point the archive at a target:
 
 ```bash
-docker run --rm -v "$PWD/out:/out" ghcr.io/tamnd/kura archive dQw4w9WgXcQ
+docker run --rm -v "$PWD/out:/out" ghcr.io/tamnd/ytb-archiver archive dQw4w9WgXcQ
 ```
 
 ## Quick start

@@ -4,7 +4,7 @@ import (
 	"fmt"
 
 	"github.com/spf13/cobra"
-	"github.com/tamnd/kura/archive"
+	"github.com/tamnd/ytb-archiver/archive"
 )
 
 // newRenderCmd builds `kura render <repo>`: re-render the HTML and Markdown views

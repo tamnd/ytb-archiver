@@ -11,8 +11,8 @@ import (
 	"embed"
 	"html/template"
 
-	"github.com/tamnd/kura/render"
-	"github.com/tamnd/kura/repo"
+	"github.com/tamnd/ytb-archiver/render"
+	"github.com/tamnd/ytb-archiver/repo"
 	"github.com/tamnd/ytb-cli/youtube"
 )
 

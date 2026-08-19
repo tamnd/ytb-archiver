@@ -11,12 +11,12 @@ The only optional external tools are `ffmpeg` (for merging separate video and au
 ## Go
 
 ```bash
-go install github.com/tamnd/kura/cmd/kura@latest
+go install github.com/tamnd/ytb-archiver/cmd/kura@latest
 ```
 
 ## Release archives and Linux packages
 
-Every [release](https://github.com/tamnd/kura/releases) attaches `tar.gz` archives (and a `.zip` for Windows) for Linux, macOS, Windows, and FreeBSD, plus `.deb`, `.rpm`, and `.apk` packages and a `checksums.txt`.
+Every [release](https://github.com/tamnd/ytb-archiver/releases) attaches `tar.gz` archives (and a `.zip` for Windows) for Linux, macOS, Windows, and FreeBSD, plus `.deb`, `.rpm`, and `.apk` packages and a `checksums.txt`.
 Download the one for your platform, extract `kura`, and put it on your `PATH`.
 
 ```bash
@@ -35,7 +35,7 @@ The image carries kura and nothing else.
 Mount a directory for the output and point the archive at a target:
 
 ```bash
-docker run --rm -v "$PWD/out:/out" ghcr.io/tamnd/kura archive dQw4w9WgXcQ
+docker run --rm -v "$PWD/out:/out" ghcr.io/tamnd/ytb-archiver archive dQw4w9WgXcQ
 ```
 
 The archive lands in `./out/youtube/...` on your host.

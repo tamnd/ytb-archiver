@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/tamnd/kura/render"
+	"github.com/tamnd/ytb-archiver/render"
 	"github.com/tamnd/ytb-cli/youtube"
 )
 
